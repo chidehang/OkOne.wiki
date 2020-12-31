@@ -1,3 +1,7 @@
+## v0.3.0
+> okone-gradle-plugin version: 0.2.0
+- 【优化】优化OkHttpClient$Builder的比较逻辑
+
 ## v0.2.0
 > okone-gradle-plugin version: 0.1.0
 - 【功能】支持接入方传入url进行预建连。
