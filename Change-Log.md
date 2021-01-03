@@ -1,3 +1,7 @@
+## v0.3.1
+> okone-gradle-plugin version: 0.2.0
+- 【修复】预建连回调失败错误
+
 ## v0.3.0
 > okone-gradle-plugin version: 0.2.0
 - 【优化】优化OkHttpClient$Builder的比较逻辑
