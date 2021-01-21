@@ -1,3 +1,7 @@
+## v0.4.0
+> okone-gradle-plugin version: 0.3.0
+- 【功能】支持对请求Request设置优先级，尽可能让高优先级请求任务先发起
+
 ## v0.3.1
 > okone-gradle-plugin version: 0.2.0
 - 【修复】预建连回调失败错误
