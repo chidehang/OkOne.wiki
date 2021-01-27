@@ -1,3 +1,7 @@
+## v1.0.0
+> okone-gradle-plugin version: 1.0.0
+- 【功能】更新混淆规则
+
 ## v0.5.0
 > okone-gradle-plugin version: 0.4.0
 - 【优化】剔除部分反射调用操作，改为直接调用的方式
