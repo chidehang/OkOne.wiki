@@ -1,3 +1,11 @@
+## v2.0.1
+> okone-gradle-plugin version: 2.0.0
+- 【优化】优化织入部分的代码
+
+## v2.0.0
+> okone-gradle-plugin version: 2.0.0
+- 【优化】使用kotlin和ASM整体重构
+
 ## v1.0.0
 > okone-gradle-plugin version: 1.0.0
 - 【功能】更新混淆规则
