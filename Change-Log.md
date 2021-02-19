@@ -1,3 +1,7 @@
+## v2.1.0
+> okone-gradle-plugin version: 2.1.0
+- 【功能】支持单独设置全局EventListener
+
 ## v2.0.1
 > okone-gradle-plugin version: 2.0.0
 - 【优化】优化织入部分的代码
