@@ -1,3 +1,7 @@
+## v2.2.0
+> okone-gradle-plugin version: 2.2.0
+- 【功能】支持添加全局Interceptor和NetworkInterceptor
+
 ## v2.1.0
 > okone-gradle-plugin version: 2.1.0
 - 【功能】支持单独设置全局EventListener
