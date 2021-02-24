@@ -1,3 +1,7 @@
+## v2.2.1
+> okone-gradle-plugin version: 2.2.1
+- 【修复】修复OkHttpClient.Builder的基本类型参数判断的错误逻辑
+
 ## v2.2.0
 > okone-gradle-plugin version: 2.2.0
 - 【功能】支持添加全局Interceptor和NetworkInterceptor
